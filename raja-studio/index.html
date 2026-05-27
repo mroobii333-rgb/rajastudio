@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Raja Studio — Premium wedding, pre-wedding, maternity & fashion photography. Capturing emotions forever with cinematic luxury." />
+  <meta name="keywords" content="Raja Studio, wedding photography, pre wedding shoot, maternity photography, fashion shoot, drone photography, India" />
+  <meta name="author" content="Raja Studio" />
+  <meta property="og:title" content="Raja Studio | Capturing Emotions Forever" />
+  <meta property="og:description" content="Luxury photography studio for weddings, portraits & cinematic moments." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>Raja Studio | Capturing Emotions Forever</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__shutter">
+      <div class="loader__blade"></div>
+      <div class="loader__blade"></div>
+      <div class="loader__blade"></div>
+      <div class="loader__blade"></div>
+      <div class="loader__blade"></div>
+      <div class="loader__blade"></div>
+    </div>
+    <div class="loader__content">
+      <span class="loader__brand">Raja Studio</span>
+      <span class="loader__tagline">Opening lens…</span>
+    </div>
+  </div>
+
+  <!-- Mouse glow -->
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="nav" id="navbar">
+    <nav class="nav__inner container">
+      <a href="#hero" class="nav__logo">Raja <span>Studio</span></a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#booking" class="nav__cta">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero__video-wrap">
+        <video class="hero__video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-holding-hands-at-the-altar-4045-large.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal-up">Capturing Emotions Forever</p>
+        <h1 class="hero__title reveal-up">Raja <span class="gold">Studio</span></h1>
+        <p class="hero__subtitle reveal-up">Cinematic wedding & portrait photography crafted with passion, precision & timeless elegance.</p>
+        <div class="hero__actions reveal-up">
+          <a href="#booking" class="btn btn--primary btn--glow">
+            <span>Book Your Session</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#gallery" class="btn btn--ghost">View Portfolio</a>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container about__grid">
+        <div class="about__visual reveal-left">
+          <div class="about__img-wrap glass">
+            <img src="https://images.unsplash.com/photo-1554048612-b6a482b22d2d?w=800&q=85" alt="Professional photographer at Raja Studio" loading="lazy" />
+          </div>
+          <div class="about__accent"></div>
+        </div>
+        <div class="about__text reveal-right">
+          <span class="section-label">About Raja Studio</span>
+          <h2 class="section-title">Where Every Frame <em>Tells a Story</em></h2>
+          <p>At Raja Studio, we don't just take photographs — we preserve the raw emotion, golden light, and fleeting glances that make your moments unforgettable. With over a decade of artistry in wedding and lifestyle photography, our team blends cinematic vision with meticulous craft.</p>
+          <p>From intimate pre-wedding sessions to grand celebrations, every project receives white-glove attention, premium retouching, and albums designed to be heirlooms.</p>
+          <div class="stats">
+            <div class="stat glass">
+              <span class="stat__num" data-count="1200">0</span>
+              <span class="stat__label">Happy Couples</span>
+            </div>
+            <div class="stat glass">
+              <span class="stat__num" data-count="15">0</span>
+              <span class="stat__label">Years Experience</span>
+            </div>
+            <div class="stat glass">
+              <span class="stat__num" data-count="50">0</span>
+              <span class="stat__label">Awards Won</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-header center reveal-up">
+          <span class="section-label">Our Services</span>
+          <h2 class="section-title">Crafted for Every <em>Milestone</em></h2>
+          <p class="section-desc">Premium photography experiences tailored to your vision.</p>
+        </div>
+        <div class="services__grid">
+          <article class="service-card glass reveal-up" data-delay="0">
+            <div class="service-card__icon">💍</div>
+            <h3>Wedding Photography</h3>
+            <p>Full-day cinematic coverage of your sacred celebration with candid & posed artistry.</p>
+            <a href="#booking" class="service-card__link">Enquire →</a>
+          </article>
+          <article class="service-card glass reveal-up" data-delay="1">
+            <div class="service-card__icon">🌅</div>
+            <h3>Pre Wedding</h3>
+            <p>Romantic destination shoots with dreamy lighting and editorial-style storytelling.</p>
+            <a href="#booking" class="service-card__link">Enquire →</a>
+          </article>
+          <article class="service-card glass reveal-up" data-delay="2">
+            <div class="service-card__icon">🤰</div>
+            <h3>Maternity Shoot</h3>
+            <p>Elegant, soft-lit sessions celebrating the beauty of motherhood.</p>
+            <a href="#booking" class="service-card__link">Enquire →</a>
+          </article>
+          <article class="service-card glass reveal-up" data-delay="3">
+            <div class="service-card__icon">👶</div>
+            <h3>Baby Shoot</h3>
+            <p>Heartwarming newborn & milestone portraits in our cozy studio setup.</p>
+            <a href="#booking" class="service-card__link">Enquire →</a>
+          </article>
+          <article class="service-card glass reveal-up" data-delay="4">
+            <div class="service-card__icon">✨</div>
+            <h3>Fashion Shoot</h3>
+            <p>High-fashion editorial looks with bold styling and magazine-ready finishes.</p>
+            <a href="#booking" class="service-card__link">Enquire →</a>
+          </article>
+          <article class="service-card glass reveal-up" data-delay="5">
+            <div class="service-card__icon">🌿</div>
+            <h3>Outdoor Photography</h3>
+            <p>Natural light sessions in scenic landscapes and urban golden-hour spots.</p>
+            <a href="#booking" class="service-card__link">Enquire →</a>
+          </article>
+          <article class="service-card glass reveal-up" data-delay="6">
+            <div class="service-card__icon">🚁</div>
+            <h3>Drone Shoot</h3>
+            <p>Breathtaking aerial cinematography for weddings, events & luxury brand films.</p>
+            <a href="#booking" class="service-card__link">Enquire →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <div class="section-header center reveal-up">
+          <span class="section-label">Portfolio</span>
+          <h2 class="section-title">Premium <em>Gallery</em></h2>
+        </div>
+      </div>
+      <div class="gallery__slider">
+        <div class="gallery__track" id="gallery-track">
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1606216794074-735e91aa2a92?w=900&q=85" alt="Wedding couple portrait" loading="lazy" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1522673602528-8ae4d5c9f1f0?w=900&q=85" alt="Pre wedding shoot" loading="lazy" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900&q=85" alt="Wedding ceremony" loading="lazy" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=900&q=85" alt="Bridal portrait" loading="lazy" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1529636798458-921d0896c4b2?w=900&q=85" alt="Couple outdoors" loading="lazy" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=85" alt="Wedding rings" loading="lazy" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1591604466039-5c35c75084c8?w=900&q=85" alt="Maternity photography" loading="lazy" /></div>
+          <div class="gallery__item"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=900&q=85" alt="Fashion portrait" loading="lazy" /></div>
+        </div>
+      </div>
+      <div class="gallery__grid container reveal-up">
+        <figure class="gallery__grid-item"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="" loading="lazy" /></figure>
+        <figure class="gallery__grid-item wide"><img src="https://images.unsplash.com/photo-1522673602528-8ae4d5c9f1f0?w=1200&q=80" alt="" loading="lazy" /></figure>
+        <figure class="gallery__grid-item"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="" loading="lazy" /></figure>
+        <figure class="gallery__grid-item"><img src="https://images.unsplash.com/photo-1606216794074-735e91aa2a92?w=600&q=80" alt="" loading="lazy" /></figure>
+        <figure class="gallery__grid-item tall"><img src="https://images.unsplash.com/photo-1591604466039-5c35c75084c8?w=600&q=85" alt="" loading="lazy" /></figure>
+        <figure class="gallery__grid-item"><img src="https://images.unsplash.com/photo-1529636798458-921d0896c4b2?w=600&q=80" alt="" loading="lazy" /></figure>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <div class="section-header center reveal-up">
+          <span class="section-label">Client Love</span>
+          <h2 class="section-title">Stories From <em>Our Couples</em></h2>
+        </div>
+        <div class="testimonials__slider" id="testimonial-slider">
+          <div class="testimonials__track">
+            <blockquote class="testimonial glass reveal-up">
+              <div class="testimonial__stars">★★★★★</div>
+              <p>"Raja Studio turned our wedding into a cinematic masterpiece. Every photo feels like a movie still — emotional, elegant, and absolutely breathtaking."</p>
+              <footer>
+                <strong>Priya & Arjun</strong>
+                <span>Wedding — Chennai</span>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial glass reveal-up">
+              <div class="testimonial__stars">★★★★★</div>
+              <p>"Our pre-wedding shoot in Goa was magical. The team made us feel like models while capturing our real laughter. Worth every rupee!"</p>
+              <footer>
+                <strong>Meera & Vikram</strong>
+                <span>Pre Wedding — Goa</span>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial glass reveal-up">
+              <div class="testimonial__stars">★★★★★</div>
+              <p>"The maternity session was so comfortable and beautiful. Soft lighting, gentle direction — they understood exactly what I wanted."</p>
+              <footer>
+                <strong>Ananya Sharma</strong>
+                <span>Maternity Shoot</span>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="testimonials__dots" id="testimonial-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram -->
+    <section id="instagram" class="section instagram">
+      <div class="container">
+        <div class="section-header center reveal-up">
+          <span class="section-label">@rajastudio</span>
+          <h2 class="section-title">Instagram <em>Reels</em></h2>
+          <p class="section-desc">Follow us for behind-the-scenes magic & latest work.</p>
+        </div>
+        <div class="instagram__grid reveal-up">
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram__card glass">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&q=80" alt="Instagram reel" loading="lazy" />
+            <span class="instagram__play">▶</span>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram__card glass">
+            <img src="https://images.unsplash.com/photo-1522673602528-8ae4d5c9f1f0?w=400&q=80" alt="Instagram reel" loading="lazy" />
+            <span class="instagram__play">▶</span>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram__card glass">
+            <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2a92?w=400&q=80" alt="Instagram reel" loading="lazy" />
+            <span class="instagram__play">▶</span>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram__card glass">
+            <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=400&q=80" alt="Instagram reel" loading="lazy" />
+            <span class="instagram__play">▶</span>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram__card glass">
+            <img src="https://images.unsplash.com/photo-1529636798458-921d0896c4b2?w=400&q=80" alt="Instagram reel" loading="lazy" />
+            <span class="instagram__play">▶</span>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="instagram__card glass">
+            <img src="https://images.unsplash.com/photo-1591604466039-5c35c75084c8?w=400&q=80" alt="Instagram reel" loading="lazy" />
+            <span class="instagram__play">▶</span>
+          </a>
+        </div>
+        <a href="https://instagram.com/rajastudio" target="_blank" rel="noopener" class="btn btn--ghost btn--center">Follow on Instagram</a>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section pricing">
+      <div class="container">
+        <div class="section-header center reveal-up">
+          <span class="section-label">Investment</span>
+          <h2 class="section-title">Premium <em>Packages</em></h2>
+          <p class="section-desc">Transparent pricing. No hidden fees. Timeless memories included.</p>
+        </div>
+        <div class="pricing__grid">
+          <article class="pricing-card glass reveal-up">
+            <span class="pricing-card__tier">Silver</span>
+            <h3>Essential</h3>
+            <div class="pricing-card__price"><span>₹</span>45,000</div>
+            <ul>
+              <li>6 Hours Coverage</li>
+              <li>1 Photographer</li>
+              <li>300 Edited Photos</li>
+              <li>Online Gallery</li>
+              <li>Highlight Reel (2 min)</li>
+            </ul>
+            <a href="#booking" class="btn btn--ghost">Choose Plan</a>
+          </article>
+          <article class="pricing-card pricing-card--featured glass reveal-up">
+            <span class="pricing-card__badge">Most Popular</span>
+            <span class="pricing-card__tier">Gold</span>
+            <h3>Signature</h3>
+            <div class="pricing-card__price"><span>₹</span>85,000</div>
+            <ul>
+              <li>Full Day Coverage</li>
+              <li>2 Photographers + Drone</li>
+              <li>600 Edited Photos</li>
+              <li>Premium Album (30 pages)</li>
+              <li>Cinematic Film (8 min)</li>
+            </ul>
+            <a href="#booking" class="btn btn--primary">Book Gold Package</a>
+          </article>
+          <article class="pricing-card glass reveal-up">
+            <span class="pricing-card__tier">Platinum</span>
+            <h3>Royal</h3>
+            <div class="pricing-card__price"><span>₹</span>1,50,000</div>
+            <ul>
+              <li>2 Days Coverage</li>
+              <li>Full Creative Team</li>
+              <li>1000+ Edited Photos</li>
+              <li>Luxury Album + Frames</li>
+              <li>Same-Day Highlights</li>
+            </ul>
+            <a href="#booking" class="btn btn--ghost">Choose Plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking" class="section booking">
+      <div class="container booking__grid">
+        <div class="booking__info reveal-left">
+          <span class="section-label">Reserve Your Date</span>
+          <h2 class="section-title">Let's Create <em>Magic Together</em></h2>
+          <p>Your dream session is one click away. Fill the form and our team will reach out within 24 hours with availability & a personalized quote.</p>
+          <ul class="booking__perks">
+            <li>✓ Free consultation call</li>
+            <li>✓ Flexible payment plans</li>
+            <li>✓ 100% satisfaction promise</li>
+          </ul>
+        </div>
+        <form class="booking__form glass reveal-right" id="booking-form" novalidate>
+          <div class="form-row">
+            <label>
+              <span>Full Name</span>
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" required placeholder="+91 98765 43210" />
+            </label>
+          </div>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@email.com" />
+          </label>
+          <label>
+            <span>Service</span>
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option>Wedding Photography</option>
+              <option>Pre Wedding</option>
+              <option>Maternity Shoot</option>
+              <option>Baby Shoot</option>
+              <option>Fashion Shoot</option>
+              <option>Outdoor Photography</option>
+              <option>Drone Shoot</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>
+              <span>Event Date</span>
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              <span>Location</span>
+              <input type="text" name="location" placeholder="City / Venue" />
+            </label>
+          </div>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Tell us about your vision…"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--full">
+            <span>Confirm Booking Request</span>
+          </button>
+          <p class="form-note">By submitting, you agree to be contacted via phone/WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="contact__grid reveal-up">
+          <div class="contact__card glass">
+            <h3>Visit Studio</h3>
+            <p>123 Creative Lane, Photography District<br />Chennai, Tamil Nadu 600001</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="contact__link">Get Directions →</a>
+          </div>
+          <div class="contact__card glass">
+            <h3>Call Us</h3>
+            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+            <p>Mon – Sat, 10 AM – 8 PM</p>
+          </div>
+          <div class="contact__card glass">
+            <h3>Email</h3>
+            <p><a href="mailto:hello@rajastudio.com">hello@rajastudio.com</a></p>
+            <p>We reply within 24 hours</p>
+          </div>
+        </div>
+        <div class="contact__map glass reveal-up">
+          <iframe
+            title="Raja Studio Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9947!2d80.2707!3d13.0827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDA0JzU3LjciTiA4MMKwMTYnMTQuNSJF!5e0!3m2!1sen!2sin!4v1"
+            width="100%"
+            height="320"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="nav__logo">Raja <span>Studio</span></a>
+        <p>Capturing Emotions Forever — luxury photography for life's finest chapters.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Explore</h4>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div class="footer__links">
+        <h4>Connect</h4>
+        <a href="https://instagram.com/rajastudio" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div class="footer__newsletter">
+        <h4>Stay Inspired</h4>
+        <form id="newsletter-form">
+          <input type="email" placeholder="Your email" required aria-label="Email for newsletter" />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>© <span id="year"></span> Raja Studio. All rights reserved.</p>
+      <p>Crafted with ♥ for timeless memories</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a
+    href="https://wa.me/919876543210?text=Hi%20Raja%20Studio!%20I%20would%20like%20to%20book%20a%20photography%20session."
+    class="whatsapp-fab"
+    target="_blank"
+    rel="noopener"
+    aria-label="Book on WhatsApp"
+    id="whatsapp-fab"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-fab__pulse"></span>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
